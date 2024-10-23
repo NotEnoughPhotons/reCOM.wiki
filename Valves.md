@@ -1,1 +1,1 @@
-Welcome to the reCOM wiki!
+A **valve** in the SOCOM engine is a data type that runs code when an event happens in the game world.
