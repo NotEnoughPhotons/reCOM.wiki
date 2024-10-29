@@ -1,4 +1,3 @@
-# Introduction
 Readers are frequently used in the engine to retrieve data from a .RDR file.
 
 # Syntax
