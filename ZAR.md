@@ -1,5 +1,5 @@
-The Zipper Archive - or ZAR format - is a format developed by Zipper Interactive that embodies a folder-like hierarchy. The format has its origins dating all the way back to the late 1990's, which was named "ZBD".
+The Zipper Archive - or ZAR format - is a format developed by Zipper Interactive that embodies a folder-like hierarchy. The format has its origins dating all the way back to the late 1990's, making its first appearance in Top Gun Hornet's Nest.
 
-Folders are given names by the use of a string table. Folders can contain other folders, which may also contain data.
+An archive is split into multiple keys. Each key is just an abstraction for arbitrary data. Keys are effectively signposts that tell you what the key is, how big it is, and how to get there.
 
-To access the directories, a Zipper reader (or "zrdr") has to index the table and look through all directories to find the path that has a matching name. Once found, you are given the path to that directory.
+In later versions, sub-directories are introduced.
