@@ -1,0 +1,2 @@
+# Introduction
+GameZ is a proprietary 3D game engine developed by Zipper Interactive. The engine was designed to support unrestricted 3D movement at fast frame rates, as well as accurate simulations on flight-mechanics, weapons, strategy, and more.
