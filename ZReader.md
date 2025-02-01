@@ -5,7 +5,7 @@ In the SOCOM engine (and in previous Zipper game titles after DeathDrome), decla
 
 These files can be compiled with a ZRDR compiler, which will then get inserted into an archive. Or, it can just exist on its own as a plain-text file.
 
-The ZRDR language bares an uncanny resemblance to the LISP language. In fact, it is likely Zipper Interactive wrote their own LISP-like compiler/interpreter for their own engine.
+The ZRDR syntax is similar to the LISP language. In fact, it is likely Zipper Interactive wrote their own LISP-like compiler/interpreter for their own engine.
 
 Snippet from ``E3CONFIG.RDR``, shipped with a SOCOM public beta.
 ```lisp
